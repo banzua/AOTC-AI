@@ -1,0 +1,1141 @@
+﻿
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:9:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:10:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:11:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:12:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:13:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:14:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:16:	Debug.Trace("BoS203 Scipt Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:18:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:19:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:20:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:21:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:22:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:23:	;store off which faction we just got kicked out 
+of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:24:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:25:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:26:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:27:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:28:	if ( kickoutFactionNumber == 4 )     ; 4 is the 
+Insitute
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:29:		if GetStage() >= 30 && GetStage() < 80
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:30:			SetStage(65)                   ; Fail the 
+quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:31:		endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoS203QuestScript.psc:32:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:102:	
+Game.GetPlayer().RemoveFromFaction(BrotherhoodofSteelFaction)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:103:	BrotherhoodofSteelFaction.SetPlayerEnemy()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:104:	
+BrotherhoodofSteelFaction.SetEnemy(PlayerFaction)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:105:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:106:	; Send out the Kickout Event to Main Quest(1)
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:107:	(MQ00 as MQ00Script).MQFactionKickoutPlayer(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:108:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:109:	;Clear Agitator from Quest Item flagged alias
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:110:	BoSRBerylliumAgitatorQuestItem.Clear()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:111:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:112:	;Shutdown VFT
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:113:	BoSFastTravelCanUse.SetValue(0)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:114:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:115:	;Shutdown Workshop Ownership
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:116:	(BostonAirportWorkshopRef as 
+WorkshopScript).SetOwnedByPlayer(false)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\BoSKickOutScript.psc:117:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:276:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:277:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:278:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:279:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:280:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:281:	RegisterForCustomEvent(pMQ00, 
+"MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:282:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:283:	Debug.Trace("DialogueRailroadScript 
+Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:284:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:285:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:286:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:287:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:288:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:289:Event 
+MQ00Script.MQFactionKickOut(MQ00Script akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:290:	;store off which faction we just got 
+kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:291:	int kickoutFactionNumber = (akArgs[0] as 
+int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:292:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:293:	Debug.Trace(SELF + " has received kickout 
+event: " + kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:294:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:295:	if ( kickoutFactionNumber == 4 )     ; 4 
+is the Insitute
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:296:		; Were you ever in Underground 
+Undercover? AND
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:297:		; You're not doing the final mission for 
+the Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:298:		if ( pRR201.GetStageDone(100) && 
+!pMQ302RR.GetStageDone(330) )
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\DialogueRailroadScript.psc:299:			pRRAct3Lost.SetStage(100)	; If so, 
+queue up Desdemona for losing
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:168:		SetStage(10)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:169:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:170:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:171:;Finally, send Faction Kickout Event
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:172:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:173:	(MQ00 as 
+MQ00Script).MQFactionKickoutPlayer(4)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:174:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:175:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:176:		; DARYL - For handling setup of the 
+LvlHostile Factions
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:177:	
+DNMasterHFScript.UpdateHostileFactionGlobals()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:178:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:179:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:180:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:181:InputEnableLayer InstKickOutLayer
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:182:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\InstKickOutQuestScript.psc:183:Function ControlToggle(int togglevalue)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:338:function SetProgress(int newLevel)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:339:	debug.trace(self + " SetProgress to level 
+" + newLevel)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:340:	; clear out inactive quests
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:341:	UpdateActiveRecruitmentQuests()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:342:	; make sure registered for faction 
+kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:343:	RegisterForCustomEvent(MQ00, 
+"MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:344:	if MinutemenProgress < newLevel
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:345:		MinutemenProgress = newLevel
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:346:		; set quest stage for all previous levels
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:347:		int i = 0
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:348:		debug.trace(self + " 
+ProgressStages.length=" + ProgressStages.length)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:349:		while i < ProgressStages.length && i < 
+MinutemenProgress
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:350:			debug.trace(self + " i=" + i)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:351:			if 
+!Quest.GetQuestStageDone(ProgressStages[i])
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:352:				debug.trace(self + "   setting stage " 
++ ProgressStages[i].stageToSet + " on " + ProgressStages[i].QuestToSet)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:353:				Quest.SetQuestStage(ProgressStages[i])
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:369:		
+Game.AddAchievement(WorkshopParent.AlliedSettlementAchievementID)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:370:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:371:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:372:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:373:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:374:Event 
+MQ00Script.MQFactionKickOut(MQ00Script akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:375:	CheckForMQAdvance()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:376:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:377:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:378:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:379:; checks if time to advance the main quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:380:; function called by:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:381:; - MQFactionKickOut event
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:382:; - SetProgress function
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:383:function CheckForMQAdvance()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:384:	debug.trace(self + "CheckForMQAdvance")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:385:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:386:	; make kickout factions mutually hostile 
+if player in Minutemen
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:387:	if MinutemenProgress > 0
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:388:		if PlayerBOS_KickedOut.GetValueInt() > 0
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:389: 			
+MinutemenFaction.SetEnemy(BrotherhoodofSteelFaction)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:390: 		endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MinutemenCentralScript.psc:391:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:8:SoundCategory Property AudioCategoryMaster Auto
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:9:SoundCategorySnapshot Property CSEndgameBink Auto
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:10:GlobalVariable Property MQ302Faction Auto
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:11:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:12:;custom event to handle getting kicked out of a Faction
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:13:CustomEvent MQFactionKickOut
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:15:; since we don't have enums:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:16:int property Faction01_Brotherhood = 1 auto const
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:17:int property Faction02_Minutemen = 2 auto const
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:18:int property Faction03_Railroad = 3 auto const
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:19:int property Faction04_Institute = 4 auto const
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:20:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:21:Faction[] property Factions auto const
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:22:{ array of factions, indexed by factionID-1 
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:23:	this may be temp once the factions are handling the 
+kickout themselves
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:24:}
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:25:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:26:Faction property PlayerFaction auto const
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:27:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:28:;function to call when the player is kicked out of a 
+Faction
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:29:Function MQFactionKickoutPlayer(int FactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:30:	;set global variable to track that you've been kicked 
+out
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:31:	;Brotherhood of Steel branch
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:32:	If FactionNumber == Faction01_Brotherhood
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:33:		PlayerBoS_KickedOut.SetValueInt(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:34:	;Railroad branch
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:35:	ElseIf FactionNumber == Faction03_Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:36:		PlayerRailroad_KickedOut.SetValueInt(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:37:	;Institute branch
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:38:	ElseIf FactionNumber == Faction04_Institute
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:39:		PlayerInstitute_KickedOut.SetValueInt(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:41:	
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:42:	; TEMP? make the faction enemies of the player
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:43:	;   ... remove after faction kickout is done on each 
+faction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:44:	PlayerFaction.SetEnemy(Factions[FactionNumber-1])
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:45:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:46:	;send the MQFactionKickOut event to anyone listening 
+for it
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:47:	;define the array to send
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:48:	Var[] kargs = new Var[1]
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:49:	kargs[0] = FactionNumber
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:50:	SendCustomEvent("MQFactionKickOut", kargs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:51:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:52:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:53:Function EndGameBinks()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:54:	;lock player controls
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:55:	InputEnableLayer myLayer = InputEnableLayer.Create()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:56:	myLayer.DisablePlayerControls(abMovement=True, 
+abFighting=True, abCamSwitch=True, abLooking=True, abSneaking=True, abMenu=True, abActivate=True, abJournalTabs=True, 
+abVATS=True, abFavorites=True)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:57:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:58:	;fade game out
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:59:	Game.SetCharGenHudMode(3)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ00Script.psc:60:	Game.FadeOutGame(True, True, 0.0, 2.0, True)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:162:InputEnableLayer Property EnableLayer Auto
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:163:{ used to disable/enable player controls }
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:164:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:165:;Function to register for custom event when player 
+gets kicked out of faction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:166:Function RegisterForFactionKickout()
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:167:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:168:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:169:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:170:;custom event listen to handle the player getting 
+kicked out of a faction
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:171:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:172:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:173:	Int myFactionNumber = (akArgs[0] as Int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:174:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:175:	;player gets kicked out of the faction they're 
+building the teleporter with
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:176:	If GetStageDone(200) == 1
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:177:		if myFactionNumber == 
+MQ206TeleporterFaction.GetValueInt()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:178:			;call reset function
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:179:			ResetFactionObjectives(myFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:180:		endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ206Script.psc:181:	;player gets kicked out of the Railroad when they 
+need help analyzing the Courser Chip
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:53:	SetupFactions()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:54:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:55:	; register for events
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:56:	RegisterForRemoteEvent(Game.GetPlayer(), 
+"OnLocationChange")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:57:	; register for faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:58:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:59:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:60:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:61:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:62:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:63:Event Actor.OnLocationChange(Actor akSender, Location 
+akOldLoc, Location akNewLoc)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:64:	debug.trace(self + " received OnLocationChange from " 
++ akSender)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:65:	; watch for player OnLocationChange events:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:66:	if akSender == Game.GetPlayer()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:67:		if GetStageDone(10) && !GetStageDone(150) && 
+akNewLoc == DiamondCityLocation
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:68:	    	; player has arrived in Diamond City
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:72:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:73:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:74:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:75:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:76:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:77:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:78:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:79:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:80:	if kickoutFactionNumber == MQ301Faction.GetValueInt()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:81:		; if I'm kicked out of the Brotherhood and I'm also 
+doing this quest with the brotherhood, let me know
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:82:		If kickoutFactionNumber == 1
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:83:			KickedOutBoS = 1
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:84:		EndIf
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:85:		; failsafe - you must now do this quest with the 
+Minutemen
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:86:		MQ301Faction.SetValueInt(2)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ301Script.psc:87:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:90:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:91:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:92:	; register for events
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:93:	RegisterForRemoteEvent(Game.GetPlayer(), 
+"OnLocationChange")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:94:	; register for faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:95:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:96:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:97:	; special handling:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:98:	; Minutemen - if with another faction, cleanup 
+MQ-related quests:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:99:	if factionID != 2
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:100:		
+MinutemenCentralQuest.HandleAttackOnInstituteByOtherFaction()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:101:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:102:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:103:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:104:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\MQ302Script.psc:105:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:13:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:14:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:15:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:16:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:17:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:18:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:19:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:20:	Debug.Trace("RR101Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:21:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:22:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:23:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:25:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:26:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:27:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:28:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:29:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:30:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:31:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:32:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:33:		SetStage(1300)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:34:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:35:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR101Script.psc:36:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:9:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:10:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:11:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:12:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:13:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:14:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:16:	Debug.Trace("RR102Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:18:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:19:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:20:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:21:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:22:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:23:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:24:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:25:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:26:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:27:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:28:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:29:		SetStage(1100)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:30:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:31:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR102Script.psc:32:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:38:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:39:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:40:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:41:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:42:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:43:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:44:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:45:	Debug.Trace("RR201Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:46:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:47:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:48:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:49:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:50:function HolotapeGivenAway()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:51:	Debug.Trace("Holotape has been given away")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:52:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:53:	if ( GetStageDone(100) && !GetStageDone(200) )   ; 
+(100) Are you actively running RR201 for the Railroad? AND (200) You haven't turned it in?
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:95:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:96:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:97:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:98:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:99:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:100:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:101:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:102:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:103:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:104:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:105:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:106:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:107:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:108:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:109:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR201Script.psc:110:	if ( kickoutFactionNumber == 4 )     ; 4 is the 
+Insitute
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:13:	Debug.Trace("RR301Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR301Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:24:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:25:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:26:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:28:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:29:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:30:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:31:	Debug.Trace("RR302Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:32:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:33:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:34:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:35:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:36:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:37:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:38:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:39:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:40:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:41:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:42:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:43:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:44:		SetStage(20000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:45:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:46:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR302Script.psc:47:	if ( kickoutFactionNumber == 4 )     ; 4 is the 
+Insitute
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:57:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:58:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:59:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:60:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:61:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:62:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:63:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:64:	Debug.Trace("RR303Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:65:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:66:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:67:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:68:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:69:; Handle the vertibird spinning event
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:70:Event OnAnimationEvent(ObjectReference akSource, 
+string asEventName)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:71:	Debug.Trace(akSource + ", " + asEventName)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:72:	if (asEventName == "VertibirdDialogueStart")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:73:		SetStage(807)   ; Let the scene know that we're 
+spinning
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:74:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:75:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:76:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:77:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:78:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:79:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:80:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:81:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:82:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:83:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:84:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:85:		SetStage(20000)                  ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:86:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:87:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR303Script.psc:88:	if ( kickoutFactionNumber == 4 )     ; 4 is the 
+Institute
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:13:	Debug.Trace("RR304Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RR304Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:7:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:8:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:9:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:10:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:11:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:12:	RegisterForCustomEvent(pMQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:13:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:14:	Debug.Trace("RRAct3LostScript Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:16:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:17:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:18:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:19:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:20:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:21:	;store off which faction we just got kicked out 
+of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:22:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:23:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:24:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:25:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:26:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:27:		SetStage(9000)                   ; Fail the 
+quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:28:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:29:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3LostScript.psc:30:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:11:	RegisterForCustomEvent(MQ00, 
+"MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:13:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:14:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:16:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:17:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:18:	;store off which faction we just got kicked 
+out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:19:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:20:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:21:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:23:	if ( kickoutFactionNumber == 3 )     ; 3 is 
+the Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:24:		SetStage(9000)                   ; Fail the 
+quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:25:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:26:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRAct3PickupScript.psc:27:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:13:	Debug.Trace("RRM01Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM01Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:13:	Debug.Trace("RRM02Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRM02Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:13:	Debug.Trace("RRR01aScript Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01aScript.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:13:	Debug.Trace("RRR01bScript Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR01bScript.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:13:	Debug.Trace("RRR02aScript Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR02a.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:13:	Debug.Trace("RRR03Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR03Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:94:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:95:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:96:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:97:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:98:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:99:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:100:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:101:	Debug.Trace("RRR04Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:102:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:103:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:104:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:105:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:106:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:107:Event MQ00Script.MQFactionKickOut(MQ00Script 
+akSender, Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:108:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:109:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:110:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:111:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:112:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:113:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:114:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:115:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:116:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR04Script.psc:117:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:13:	Debug.Trace("RRR05Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR05Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:13:	Debug.Trace("RRR06Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR06Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:13:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:14:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:16:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:17:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:18:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:19:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:20:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:21:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:23:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:24:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:25:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:26:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR07Script.psc:27:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:13:	Debug.Trace("RRR08Script Intialized")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:14:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:15:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:16:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:17:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:18:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:19:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:20:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:21:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:23:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:24:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:25:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:26:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:27:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:28:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR08Script.psc:29:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:13:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:14:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:16:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:17:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:18:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:19:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:20:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:21:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:23:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:24:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:25:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:26:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR09Script.psc:27:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:9:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:10:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:11:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:12:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:13:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:14:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:16:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:17:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:18:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:19:; Used to initially count the number of people in the 
+patrol
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:20:function EnemyCount()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:21:	nNumberOfBOS += 1
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:22:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:23:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:24:; Called when someone in the patrol dies
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:28:		SetStage(200)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:29:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:30:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:31:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:32:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:33:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:34:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:35:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:36:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:37:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:38:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:39:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:40:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:41:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:42:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR10Script.psc:43:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:6:function InitializeQuest()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:7:	if initialized
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:8:		return
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:9:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:10:
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:11:	RegisterForCustomEvent(MQ00, "MQFactionKickOut")
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:12:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:13:	initialized = true
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:14:endFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:16:; handle faction kickout event
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:17:Event MQ00Script.MQFactionKickOut(MQ00Script akSender, 
+Var[] akArgs)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:18:	;store off which faction we just got kicked out of
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:19:	int kickoutFactionNumber = (akArgs[0] as int)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:20:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:21:	Debug.Trace("Received kickout event: " + 
+kickoutFactionNumber)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:22:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:23:	if ( kickoutFactionNumber == 3 )     ; 3 is the 
+Railroad
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:24:		SetStage(9000)                   ; Fail the quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:25:	endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:26:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\RRR11Script.psc:27:EndEvent
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:59:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:60:Game.GetPlayer().AddSpell(
+TeleportPlayerOutSpell, abVerbose=False)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:61:Utility.Wait(4.0)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:62:Game.GetPlayer().MoveTo(In
+stKickOutExteriorMarker.GetReference())
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:63:InstituteMapMarker.Disable()
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:64:(MQ00 as 
+MQ00Script).MQFactionKickoutPlayer(4)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:65:Game.GetPlayer().RemoveFro
+mFaction(InstituteFaction)
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:66:InstituteTeleportEffects.Stop()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:67:kmyquest.ControlToggle(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:68:;SetStage(200)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:69:;END CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:70:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:71:;END FRAGMENT
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:72:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:73:;BEGIN FRAGMENT 
+Fragment_Stage_0200_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_InstKickOut_0016D036.psc:74:Function 
+Fragment_Stage_0200_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:7:Min301.SetStage(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:8:Min301.SetStage(100) ; 
+complete
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:9:Min301.Stop()
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:10:MinutemenCentralQuest.SetProgress(6)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:11:MQ302.SetStage(1000) ; 
+complete
+> E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:12:MQ00.MQFactionKickoutPlayer(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:13:;END CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:14:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:15:;END FRAGMENT
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:16:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:17:;BEGIN FRAGMENT 
+Fragment_Stage_0010_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:18:Function 
+Fragment_Stage_0010_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:19:;BEGIN AUTOCAST TYPE 
+MinDestBOSScript
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:20:Quest __temp = self as 
+Quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:21:MinDestBOSScript kmyQuest 
+= __temp as MinDestBOSScript
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MinDestBoS_000DFB3C.psc:22:;END AUTOCAST
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:6:;BEGIN AUTOCAST TYPE mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:7:Quest __temp = self as Quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:8:mq00script kmyQuest = __temp as 
+mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:9:;END AUTOCAST
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:10:;BEGIN CODE
+> E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:11:kmyquest.MQFactionKickoutPlayer(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:12:;END CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:13:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:14:;END FRAGMENT
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:15:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:16:;BEGIN FRAGMENT 
+Fragment_Stage_0030_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:17:Function 
+Fragment_Stage_0030_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:18:;BEGIN AUTOCAST TYPE mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:19:Quest __temp = self as Quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:20:mq00script kmyQuest = __temp as 
+mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:21:;END AUTOCAST
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:22:;BEGIN CODE
+> E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:23:kmyquest.MQFactionKickoutPlayer(3)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:24:;END CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:25:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:26:;END FRAGMENT
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:27:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:28:;BEGIN FRAGMENT 
+Fragment_Stage_0040_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:29:Function 
+Fragment_Stage_0040_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:30:;BEGIN AUTOCAST TYPE mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:31:Quest __temp = self as Quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:32:mq00script kmyQuest = __temp as 
+mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:33:;END AUTOCAST
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:34:;BEGIN CODE
+> E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:35:kmyquest.MQFactionKickoutPlayer(4)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:36:;END CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:37:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:38:;END FRAGMENT
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:39:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:40:;BEGIN FRAGMENT 
+Fragment_Stage_0050_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:41:Function 
+Fragment_Stage_0050_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:42:;BEGIN AUTOCAST TYPE mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:43:Quest __temp = self as Quest
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:44:mq00script kmyQuest = __temp as 
+mq00script
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ00_000C9B0B.psc:45:;END AUTOCAST
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:230:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:231:;BEGIN FRAGMENT 
+Fragment_Stage_0200_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:232:Function 
+Fragment_Stage_0200_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:233:;BEGIN CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:234:if InstKickout.IsRunning() == 0
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:235:MQ00.MQFactionKickoutPlayer(4)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:236:Game.GetPlayer().RemoveFromFact
+ion(InstituteFaction)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:237:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:238:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:239:;Move player to exterior
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:240:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:241:endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:242:SetObjectiveCompleted(180)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:243:;END CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:244:EndFunction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ206_000229EC.psc:245:;END FRAGMENT
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:197:MQ302BoS.SetStage(400)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:198:elseif MQ302Faction.GetValue() 
+== 2
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:199:MQ302Min.SetStage(1400)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:200:else
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:201:;Handle kicking player out of 
+Institute, since it hasn't happened
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:202:(MQ00 as 
+MQ00Script).MQFactionKickoutPlayer(4)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:203:Game.GetPlayer().RemoveFromFact
+ion(InstituteFaction)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:204:MQ302RR.SetStage(400)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:205:endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:206:InstituteMapMarker.Disable()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:207:Game.GetPlayer().AddItem(PulseC
+harge.GetReference())
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:208:ReactorActivator.GetReference().Enable()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:209:;Need to open the Old Robotics 
+Load Door
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:210:OldRoboticsDoorNoUse.disable()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:211:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_MQ302_000229EE.psc:212:;Set checkpoint faction global
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:13:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:14:;BEGIN FRAGMENT 
+Fragment_Stage_0100_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:15:Function 
+Fragment_Stage_0100_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:16:;BEGIN CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:17:; Send out the Kickout 
+Event for the Railroad (3)
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:18:(MQ00 as 
+MQ00Script).MQFactionKickoutPlayer(3)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:19:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:20:; Make the player hostile 
+to the Railroad Faction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:21:Game.GetPlayer().RemoveFromF
+action(pRailroadFaction)
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:22:pRailroadFaction.SetPlayerEnemy()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:23:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:24:; Tracking no longer in 
+faction and kicked out 
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:25:pPlayerRailroad_IsInFaction.SetValue(0)
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:26:pPlayerRailroad_KickedOut.SetValue(1)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:27:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0016C207.psc:28:; Put up a message box
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:3:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:4:;BEGIN FRAGMENT 
+Fragment_Stage_0100_Item_00
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:5:Function 
+Fragment_Stage_0100_Item_00()
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:6:;BEGIN CODE
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:7:; Send out the Kickout Event 
+for the Railroad (3)
+> E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:8:(MQ00 as 
+MQ00Script).MQFactionKickoutPlayer(3)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:9:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:10:; Make the player hostile 
+to the Railroad Faction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:11:Game.GetPlayer().RemoveFromF
+action(pRailroadFaction)
+  E:\Jeux\Fallout 
+4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:12:pRailroadFaction.SetEnemy(pPlayerFaction)
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:13:
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:14:; Put up a message box
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:15:if ( GetStageDone(50) )     
+        ; Did you ever join the Railroad?
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:16:  pRRKickoutMessage.Show()  
+  ; If so, you get alerted you're out of the faction
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:17:endif
+  E:\Jeux\Fallout 4\Data\Scripts\Source\Base\Fragments\Quests\QF_RRKickOut_0117ACD1.psc:18:
+
+
