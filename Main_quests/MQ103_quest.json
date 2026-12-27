@@ -1,0 +1,1302 @@
+{
+	"exportSummary": {
+		"schema": "K2040_xEdit_JSON_Exporter_summary_v1_6",
+		"sourcePlugin": "",
+		"exportMode": "ALL",
+		"exportedMainRecords": "4",
+		"exportedTES4Records": "0",
+		"headerRecordCount": "",
+		"selectedRecordSignatures": "SCEN_INFO_DIAL_QUST",
+		"selectedRecordSignatureSuffixApplied": "true",
+		"recordTypes": {
+			"Scene (SCEN)": "1",
+			"Dialog Response (INFO)": "1",
+			"Dialog Topic (DIAL)": "1",
+			"Quest (QUST)": "1"
+		},
+		"recordTypeList": [
+			{
+				"signature": "SCEN",
+				"name": "Scene",
+				"count": "1"
+			},
+			{
+				"signature": "INFO",
+				"name": "Dialog Response",
+				"count": "1"
+			},
+			{
+				"signature": "DIAL",
+				"name": "Dialog Topic",
+				"count": "1"
+			},
+			{
+				"signature": "QUST",
+				"name": "Quest",
+				"count": "1"
+			}
+		]
+	},
+	"root": {
+		"records": {
+			"SCEN_000865AB_MQ103DetectiveSignScene": {
+				"_recordSignature": "SCEN",
+				"_formIdLoadOrder": "000865AB",
+				"_formIdFixed": "000865AB",
+				"_editorId": "MQ103DetectiveSignScene",
+				"_fullName": "",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "MQ103DetectiveSignScene [SCEN:000865AB]",
+				"_xEditPath": "SCEN",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [67] GRUP Quest Children of MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5] \\ [2] MQ103DetectiveSignScene [SCEN:000865AB]",
+				"Quest": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "SCEN \\ Record Header",
+					"Signature": "SCEN",
+					"Data Size": "264",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "MQ103DetectiveSignScene [SCEN:000865AB]",
+					"Version Control Info 1": "57 1E 07 00",
+					"Form Version": "119",
+					"Version Control Info 2": "01 00"
+				},
+				"EDID - Editor ID": "MQ103DetectiveSignScene",
+				"FNAM - Flags": {
+					"_xEditElementName": "FNAM - Flags",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "SCEN \\ FNAM - Flags",
+					"Show All Text": "1"
+				},
+				"Phases": {
+					"_xEditElementName": "Phases",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "SCEN \\ Phases",
+					"items": [
+						{
+							"Phase": {
+								"_xEditElementName": "Phase",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "SCEN \\ Phases \\ Phase",
+								"HNAM - Marker Phase Start": "",
+								"NAM0 - Name": "",
+								"NEXT - Marker Start Conditions": "",
+								"NEXT - Marker Completion Conditions": "",
+								"WNAM - Editor Width": "500",
+								"HNAM - Marker Phase End": ""
+							}
+						}
+					]
+				},
+				"Actors": {
+					"_xEditElementName": "Actors",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "SCEN \\ Actors",
+					"items": [
+						{
+							"Actor": {
+								"_xEditElementName": "Actor",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "SCEN \\ Actors \\ Actor",
+								"ALID - Alias ID": "-2",
+								"LNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"DNAM - Behaviour Flags": {
+									"_xEditElementName": "DNAM - Behaviour Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "SCEN \\ Actors \\ Actor \\ DNAM - Behaviour Flags",
+									"Death End": "1",
+									"Combat End": "1",
+									"Dialogue Pause": "1"
+								}
+							}
+						}
+					]
+				},
+				"Actions": {
+					"_xEditElementName": "Actions",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "SCEN \\ Actions",
+					"items": [
+						{
+							"Action": {
+								"_xEditElementName": "Action",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "SCEN \\ Actions \\ Action",
+								"ANAM - Type": "Dialogue",
+								"NAM0 - Name": "",
+								"ALID - Alias ID": "-2",
+								"INAM - Index": "1",
+								"SNAM - Start Phase": "0",
+								"ENAM - End Phase": "0",
+								"Dialogue": {
+									"_xEditElementName": "Dialogue",
+									"_xEditElementType": "etSubRecordStruct",
+									"_xEditElementPath": "SCEN \\ Actions \\ Action \\ Dialogue",
+									"DATA - Topic": "[DIAL:00086561]",
+									"DMAX - Looping - Max": "10.000000",
+									"DMIN - Looping - Min": "1.000000"
+								},
+								"ANAM - Marker": ""
+							}
+						}
+					]
+				},
+				"PNAM - Quest": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+				"INAM - Last Action Index": "1",
+				"VNAM - Actor Behavior Settings": {
+					"_xEditElementName": "VNAM - Actor Behavior Settings",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "SCEN \\ VNAM - Actor Behavior Settings",
+					"Death": "Don't Set All",
+					"Combat": "Don't Set All",
+					"Player Dialogue": "Don't Set All",
+					"Observe Combat": "Don't Set All"
+				},
+				"SCQS - Set Parent Quest Stage": {
+					"_xEditElementName": "SCQS - Set Parent Quest Stage",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "SCEN \\ SCQS - Set Parent Quest Stage",
+					"On Begin": "-1",
+					"On End": "30"
+				},
+				"XNAM - Index": "0"
+			},
+			"INFO_0008656D": {
+				"_recordSignature": "INFO",
+				"_formIdLoadOrder": "0008656D",
+				"_formIdFixed": "0008656D",
+				"_editorId": "",
+				"_fullName": "",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "[INFO:0008656D] ('A detective agency. Maybe they can help me?' in GRUP Topic Children of [DIAL:00086561])",
+				"_xEditPath": "INFO",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [67] GRUP Quest Children of MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5] \\ [1] GRUP Topic Children of [DIAL:00086561] \\ [0] [INFO:0008656D] ('A detective agency. Maybe they can help me?' in GRUP Topic Children of [DIAL:00086561])",
+				"Topic": "[DIAL:00086561]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "INFO \\ Record Header",
+					"Signature": "INFO",
+					"Data Size": "194",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "[INFO:0008656D] ('A detective agency. Maybe they can help me?' in GRUP Topic Children of [DIAL:00086561])",
+					"Version Control Info 1": "04 35 01 00",
+					"Form Version": "131",
+					"Version Control Info 2": "02 00"
+				},
+				"ENAM - Response flags": {
+					"_xEditElementName": "ENAM - Response flags",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "INFO \\ ENAM - Response flags",
+					"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"Reset Hours": "0.000000"
+				},
+				"Responses": {
+					"_xEditElementName": "Responses",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "INFO \\ Responses",
+					"items": [
+						{
+							"Response": {
+								"_xEditElementName": "Response",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "INFO \\ Responses \\ Response",
+								"TRDA - Response Data": {
+									"_xEditElementName": "TRDA - Response Data",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "INFO \\ Responses \\ Response \\ TRDA - Response Data",
+									"Emotion": "FFFF - None Reference [FFFFFFFF]",
+									"Response number": "1",
+									"Sound File": "NULL - Null Reference [00000000]",
+									"Unknown": "01",
+									"Interrupt Percentage": "0",
+									"Camera Target Alias": "-1",
+									"Camera Location Alias": "-1"
+								},
+								"NAM1 - Response Text": "A detective agency. Maybe they can help me? ",
+								"NAM2 - Script Notes": "seeing a sign for a detective agency, thinking out loud, still looking for Shaun in Diamond City",
+								"NAM3 - Edits": "",
+								"NAM4 - Alternate LIP Text": "",
+								"NAM9 - Text Hash": "10 4F 4A A6 CD 1A D0 01"
+							}
+						}
+					]
+				},
+				"NAM0 - Start Scene Phase": "",
+				"INAM - Subtitle Priority": "Normal"
+			},
+			"DIAL_00086561": {
+				"_recordSignature": "DIAL",
+				"_formIdLoadOrder": "00086561",
+				"_formIdFixed": "00086561",
+				"_editorId": "",
+				"_fullName": "",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "[DIAL:00086561]",
+				"_xEditPath": "DIAL",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [67] GRUP Quest Children of MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5] \\ [0] [DIAL:00086561]",
+				"Quest": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "DIAL \\ Record Header",
+					"Signature": "DIAL",
+					"Data Size": "50",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "[DIAL:00086561]",
+					"Version Control Info 1": "92 1D 04 00",
+					"Form Version": "118",
+					"Version Control Info 2": "01 00"
+				},
+				"PNAM - Priority": "50.000000",
+				"QNAM - Quest": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+				"DATA - Data": {
+					"_xEditElementName": "DATA - Data",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "DIAL \\ DATA - Data",
+					"Topic Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"Category": "Scene",
+					"Subtype": "Enter"
+				},
+				"SNAM - Subtype Name": "SCEN",
+				"TIFC - Info Count": "1"
+			},
+			"QUST_000229E5_MQ103": {
+				"_recordSignature": "QUST",
+				"_formIdLoadOrder": "000229E5",
+				"_formIdFixed": "000229E5",
+				"_editorId": "MQ103",
+				"_fullName": "Jewel of the Commonwealth",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+				"_xEditPath": "QUST",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [66] MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "QUST \\ Record Header",
+					"Signature": "QUST",
+					"Data Size": "1903",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+					"Version Control Info 1": "04 35 01 00",
+					"Form Version": "131",
+					"Version Control Info 2": "03 00"
+				},
+				"EDID - Editor ID": "MQ103",
+				"VMAD - Virtual Machine Adapter": {
+					"_xEditElementName": "VMAD - Virtual Machine Adapter",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter",
+					"Version": "6",
+					"Object Format": "2",
+					"Scripts": {
+						"_xEditElementName": "Scripts",
+						"_xEditElementType": "etArray",
+						"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts"
+					},
+					"Script Fragments": {
+						"_xEditElementName": "Script Fragments",
+						"_xEditElementType": "etStruct",
+						"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments",
+						"Extra bind data version": "3",
+						"FragmentCount": "6",
+						"ScriptName": "Fragments:Quests:QF_MQ103_000229E5",
+						"Script": {
+							"_xEditElementName": "Script",
+							"_xEditElementType": "etUnion",
+							"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script",
+							"Script Data": {
+								"_xEditElementName": "Script Data",
+								"_xEditElementType": "etStruct",
+								"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data",
+								"Flags": "Local",
+								"Properties": {
+									"_xEditElementName": "Properties",
+									"_xEditElementType": "etArray",
+									"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties",
+									"items": [
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "Alias_DetectiveSign01",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+															"Alias": "002 DetectiveSign01",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "Alias_DetectiveSign02",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+															"Alias": "004 DetectiveSign02",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "Alias_Ellie",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+															"Alias": "001 Ellie",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "MQ102",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ102 \"Out of Time\" [QUST:0001CC2A]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "MQ102SkippedCodsworth",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ102SkippedCodsworth [GLOB:000555E1]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "MQ103DetectiveSignScene",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ103DetectiveSignScene [SCEN:000865AB]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "pMQ104",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ104 \"Unlikely Valentine\" [QUST:0001F25E]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										}
+									]
+								}
+							}
+						},
+						"Fragments": {
+							"_xEditElementName": "Fragments",
+							"_xEditElementType": "etArray",
+							"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments",
+							"items": [
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "10",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ103_000229E5",
+										"FragmentName": "Fragment_Stage_0010_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "20",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ103_000229E5",
+										"FragmentName": "Fragment_Stage_0020_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "25",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ103_000229E5",
+										"FragmentName": "Fragment_Stage_0025_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "30",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ103_000229E5",
+										"FragmentName": "Fragment_Stage_0030_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "100",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ103_000229E5",
+										"FragmentName": "Fragment_Stage_0100_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "1000",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ103_000229E5",
+										"FragmentName": "Fragment_Stage_1000_Item_00"
+									}
+								}
+							]
+						}
+					},
+					"Aliases": {
+						"_xEditElementName": "Aliases",
+						"_xEditElementType": "etArray",
+						"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases",
+						"items": [
+							{
+								"Alias": {
+									"_xEditElementName": "Alias",
+									"_xEditElementType": "etStruct",
+									"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias",
+									"Object Union": {
+										"_xEditElementName": "Object Union",
+										"_xEditElementType": "etUnion",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union",
+										"Object v2": {
+											"_xEditElementName": "Object v2",
+											"_xEditElementType": "etStruct",
+											"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union \\ Object v2",
+											"FormID": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+											"Alias": "002 DetectiveSign01",
+											"Unused": "0"
+										}
+									},
+									"Version": "6",
+									"Object Format": "2",
+									"Alias Scripts": {
+										"_xEditElementName": "Alias Scripts",
+										"_xEditElementType": "etArray",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts",
+										"items": [
+											{
+												"Script": {
+													"_xEditElementName": "Script",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script",
+													"ScriptName": "DefaultAliasOnActivate",
+													"Flags": "Local",
+													"Properties": {
+														"_xEditElementName": "Properties",
+														"_xEditElementType": "etArray",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties",
+														"items": [
+															{
+																"Property": {
+																	"_xEditElementName": "Property",
+																	"_xEditElementType": "etStruct",
+																	"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property",
+																	"propertyName": "BlockWhilePlayerIsInCombat",
+																	"Type": "Bool",
+																	"Flags": "Edited",
+																	"Value": {
+																		"_xEditElementName": "Value",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property \\ Value"
+																	}
+																}
+															},
+															{
+																"Property": {
+																	"_xEditElementName": "Property",
+																	"_xEditElementType": "etStruct",
+																	"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property",
+																	"propertyName": "StageToSet",
+																	"Type": "Int32",
+																	"Flags": "Edited",
+																	"Value": {
+																		"_xEditElementName": "Value",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property \\ Value"
+																	}
+																}
+															}
+														]
+													}
+												}
+											}
+										]
+									}
+								}
+							},
+							{
+								"Alias": {
+									"_xEditElementName": "Alias",
+									"_xEditElementType": "etStruct",
+									"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias",
+									"Object Union": {
+										"_xEditElementName": "Object Union",
+										"_xEditElementType": "etUnion",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union",
+										"Object v2": {
+											"_xEditElementName": "Object v2",
+											"_xEditElementType": "etStruct",
+											"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union \\ Object v2",
+											"FormID": "MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]",
+											"Alias": "004 DetectiveSign02",
+											"Unused": "0"
+										}
+									},
+									"Version": "6",
+									"Object Format": "2",
+									"Alias Scripts": {
+										"_xEditElementName": "Alias Scripts",
+										"_xEditElementType": "etArray",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts",
+										"items": [
+											{
+												"Script": {
+													"_xEditElementName": "Script",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script",
+													"ScriptName": "DefaultAliasOnActivate",
+													"Flags": "Local",
+													"Properties": {
+														"_xEditElementName": "Properties",
+														"_xEditElementType": "etArray",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties",
+														"items": [
+															{
+																"Property": {
+																	"_xEditElementName": "Property",
+																	"_xEditElementType": "etStruct",
+																	"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property",
+																	"propertyName": "BlockWhilePlayerIsInCombat",
+																	"Type": "Bool",
+																	"Flags": "Edited",
+																	"Value": {
+																		"_xEditElementName": "Value",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property \\ Value"
+																	}
+																}
+															},
+															{
+																"Property": {
+																	"_xEditElementName": "Property",
+																	"_xEditElementType": "etStruct",
+																	"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property",
+																	"propertyName": "StageToSet",
+																	"Type": "Int32",
+																	"Flags": "Edited",
+																	"Value": {
+																		"_xEditElementName": "Value",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property \\ Value"
+																	}
+																}
+															}
+														]
+													}
+												}
+											}
+										]
+									}
+								}
+							}
+						]
+					}
+				},
+				"FULL - Name": "Jewel of the Commonwealth",
+				"DNAM - General": {
+					"_xEditElementName": "DNAM - General",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "QUST \\ DNAM - General",
+					"Flags": {
+						"_xEditElementName": "Flags",
+						"_xEditElementType": "etValue",
+						"_xEditElementPath": "QUST \\ DNAM - General \\ Flags",
+						"Run Once": "1"
+					},
+					"Priority": "70",
+					"Unused": [
+						{
+							"Unused": "00"
+						},
+						{
+							"Unused": "00 00 00"
+						}
+					],
+					"Delay Time": "0.000000",
+					"Type": "Main Quest"
+				},
+				"XNAM - Quest Completion XP": "XPActOneSmaller [GLOB:00178D5B]",
+				"FLTR - Filter": "Main Quest\\",
+				"NEXT - Marker": "",
+				"Stages": {
+					"_xEditElementName": "Stages",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "QUST \\ Stages",
+					"items": [
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "10",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "155"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "[LOG] Quest Start",
+												"CNAM - Log Entry": "Diamond City is the largest settlement in the Commonwealth. It's the best place to begin the search for Shaun."
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "20",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "0"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "Player enters Diamond City"
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "25",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "0"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "Player activates detective sign"
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "30",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "0"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "[LOG] Player knows about Valentine's Office",
+												"CNAM - Log Entry": "I've discovered that Diamond City is the home of a detective, Nick Valentine. He might be able to help me find Shaun."
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "100",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "0"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": {
+													"_xEditElementName": "QSDT - Stage Flags",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry \\ QSDT - Stage Flags",
+													"Complete Quest": "1"
+												},
+												"NAM2 - Note": "[LOG] Quest End, Start MQ104",
+												"CNAM - Log Entry": "I need to find Nick Valentine, the detective who could help me locate Shaun. Nick was last seen heading to Park Street Station on a case."
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "1000",
+									"Flags": {
+										"_xEditElementName": "Flags",
+										"_xEditElementType": "etValue",
+										"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index \\ Flags",
+										"Run On Stop": "1"
+									},
+									"Unknown": "0"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "Run on Stop"
+											}
+										}
+									]
+								}
+							}
+						}
+					]
+				},
+				"Objectives": {
+					"_xEditElementName": "Objectives",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "QUST \\ Objectives",
+					"items": [
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "10",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Go to Diamond City",
+								"Targets": {
+									"_xEditElementName": "Targets",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets",
+									"items": [
+										{
+											"Target": {
+												"_xEditElementName": "Target",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target",
+												"QSTA - Target": {
+													"_xEditElementName": "QSTA - Target",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ QSTA - Target",
+													"Alias": "000 DiamondCityMapMarker",
+													"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+													"Keyword": "NULL - Null Reference [00000000]"
+												}
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "20",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Find Information about Shaun",
+								"Targets": {
+									"_xEditElementName": "Targets",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets",
+									"items": [
+										{
+											"Target": {
+												"_xEditElementName": "Target",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target",
+												"QSTA - Target": {
+													"_xEditElementName": "QSTA - Target",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ QSTA - Target",
+													"Alias": "000 DiamondCityMapMarker",
+													"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+													"Keyword": "NULL - Null Reference [00000000]"
+												},
+												"Conditions": {
+													"_xEditElementName": "Conditions",
+													"_xEditElementType": "etSubRecordArray",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions",
+													"items": [
+														{
+															"Condition": {
+																"_xEditElementName": "Condition",
+																"_xEditElementType": "etSubRecordStruct",
+																"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition",
+																"CTDA - CTDA": {
+																	"_xEditElementName": "CTDA - CTDA",
+																	"_xEditElementType": "etSubRecord",
+																	"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA",
+																	"Type": "10000000",
+																	"Unused": [
+																		{
+																			"Unused": "00 00 00"
+																		},
+																		{
+																			"Unused": "B9 26"
+																		}
+																	],
+																	"Comparison Value": "0.000000",
+																	"Function": "GetInCurrentLocation",
+																	"Parameter #1": "DiamondCityLocation \"Diamond City\" [LCTN:00002CEF]",
+																	"Parameter #2": {
+																		"_xEditElementName": "Parameter #2",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+																	},
+																	"Run On": "Subject",
+																	"Reference": "0",
+																	"Parameter #3": "-1"
+																}
+															}
+														}
+													]
+												}
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "30",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Go to Valentine's Detective Agency",
+								"Targets": {
+									"_xEditElementName": "Targets",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets",
+									"items": [
+										{
+											"Target": {
+												"_xEditElementName": "Target",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target",
+												"QSTA - Target": {
+													"_xEditElementName": "QSTA - Target",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ QSTA - Target",
+													"Alias": "001 Ellie",
+													"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+													"Keyword": "NULL - Null Reference [00000000]"
+												}
+											}
+										}
+									]
+								}
+							}
+						}
+					]
+				},
+				"ANAM - Next Alias ID": "5",
+				"Aliases": {
+					"_xEditElementName": "Aliases",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "QUST \\ Aliases",
+					"items": [
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALLS - Location Alias ID": "3",
+								"ALID - Alias Name": "DiamondCityLocation",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"ALFL - Specific Location": "DiamondCityLocation \"Diamond City\" [LCTN:00002CEF]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "0",
+								"ALID - Alias Name": "DiamondCityMapMarker",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"ALFR - Forced Reference": "DiamondCityMapMarkerRef [REFR:0001CAD5] (places MapMarker \"Monsignor Plaza\" [STAT:00000010] in GRUP Cell Persistent Children of [CELL:00000FEF] (in DiamondCity \"Diamond City\" [WRLD:00000F94]) at -1,-1)",
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "1",
+								"ALID - Alias Name": "Ellie",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"ALUA - Unique Actor": "ElliePerkins \"Ellie Perkins\" [NPC_:000222A2]",
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "2",
+								"ALID - Alias Name": "DetectiveSign01",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"Location Alias Reference": {
+									"_xEditElementName": "Location Alias Reference",
+									"_xEditElementType": "etSubRecordStruct",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ Location Alias Reference",
+									"ALFA - Alias": "003 DiamondCityLocation",
+									"ALRT - Ref Type": "AutofillGeneric05 [LCRT:000782A4]"
+								},
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "4",
+								"ALID - Alias Name": "DetectiveSign02",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"Location Alias Reference": {
+									"_xEditElementName": "Location Alias Reference",
+									"_xEditElementType": "etSubRecordStruct",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ Location Alias Reference",
+									"ALFA - Alias": "003 DiamondCityLocation",
+									"ALRT - Ref Type": "AutofillGeneric06 [LCRT:0007828F]"
+								},
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						}
+					]
+				},
+				"GNAM - Quest Group": "qgMQ103 [KYWD:000E6B20]",
+				"SNAM - SWF File": "Components\\Quest Vault Boys\\Act 1 Quest\\MQ103_Jewel of the Commonwealth.swf"
+			}
+		},
+		"_rootType": "selectedRecords",
+		"selectedRecordCount": "4"
+	},
+	"schema": "K2040_xEdit_JSON_Exporter_v1_6",
+	"description": "Full raw xEdit tree export",
+	"exporter": "K2040_xEdit_JSON_Exporter_v1_6.pas",
+	"exportMode": "ALL",
+	"exportedRecordCount": "4",
+	"exportValidation": {
+		"schema": "K2040_xEdit_JSON_Exporter_validation_v1_6",
+		"status": "generated",
+		"note": "For Bethesda plugins, TES4 HEDR Number of Records commonly compares to non-TES4 main records plus GRUP containers.",
+		"formula": "calculatedHeaderComparableTotal = exportedMainRecords - exportedTES4Records + detectedGroupContainers",
+		"headerRecordCount": "",
+		"exportedMainRecords": "4",
+		"exportedTES4Records": "0",
+		"exportedNonTES4MainRecords": "4",
+		"detectedGroupContainers": "3",
+		"calculatedHeaderComparableTotal": "7",
+		"matchesHeader": "false",
+		"recordSignatures": {
+			"SCEN": "1",
+			"INFO": "1",
+			"DIAL": "1",
+			"QUST": "1"
+		},
+		"detectedGroupNames": [
+			{
+				"name": "GRUP Top \"QUST\""
+			},
+			{
+				"name": "GRUP Quest Children of MQ103 \"Jewel of the Commonwealth\" [QUST:000229E5]"
+			},
+			{
+				"name": "GRUP Topic Children of [DIAL:00086561]"
+			}
+		]
+	},
+	"outputFile": "E:\\Jeux\\FO4Edit 4.1.5f\\Edit Scripts\\K2040_xEdit_JSON_Exporter\\Exports\\MQ103_quest.json",
+	"autoNamingPattern": "<PluginName>.json or <PluginName>_SIGNATURES.json for selected records"
+}

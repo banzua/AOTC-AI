@@ -1,0 +1,1778 @@
+{
+	"exportSummary": {
+		"schema": "K2040_xEdit_JSON_Exporter_summary_v1_6",
+		"sourcePlugin": "",
+		"exportMode": "ALL",
+		"exportedMainRecords": "4",
+		"exportedTES4Records": "0",
+		"headerRecordCount": "",
+		"selectedRecordSignatures": "INFO_DIAL_QUST",
+		"selectedRecordSignatureSuffixApplied": "true",
+		"recordTypes": {
+			"Dialog Response (INFO)": "2",
+			"Dialog Topic (DIAL)": "1",
+			"Quest (QUST)": "1"
+		},
+		"recordTypeList": [
+			{
+				"signature": "INFO",
+				"name": "Dialog Response",
+				"count": "2"
+			},
+			{
+				"signature": "DIAL",
+				"name": "Dialog Topic",
+				"count": "1"
+			},
+			{
+				"signature": "QUST",
+				"name": "Quest",
+				"count": "1"
+			}
+		]
+	},
+	"root": {
+		"records": {
+			"INFO_0020C5CC": {
+				"_recordSignature": "INFO",
+				"_formIdLoadOrder": "0020C5CC",
+				"_formIdFixed": "0020C5CC",
+				"_editorId": "",
+				"_fullName": "",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "[INFO:0020C5CC] ('You find a Courser, don't underestimate it. The chip's no good if you're dead.' in GRUP Topic Children of [DIAL:0020C5CA])",
+				"_xEditPath": "INFO",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [79] GRUP Quest Children of MQ205 \"Hunter/Hunted\" [QUST:000229EB] \\ [1] GRUP Topic Children of [DIAL:0020C5CA] \\ [1] [INFO:0020C5CC] ('You find a Courser, don't underestimate it. The chip's no good if you're dead.' in GRUP Topic Children of [DIAL:0020C5CA])",
+				"Topic": "[DIAL:0020C5CA]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "INFO \\ Record Header",
+					"Signature": "INFO",
+					"Data Size": "179",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "[INFO:0020C5CC] ('You find a Courser, don't underestimate it. The chip's no good if you're dead.' in GRUP Topic Children of [DIAL:0020C5CA])",
+					"Version Control Info 1": "04 35 01 00",
+					"Form Version": "131",
+					"Version Control Info 2": "02 00"
+				},
+				"ENAM - Response flags": {
+					"_xEditElementName": "ENAM - Response flags",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "INFO \\ ENAM - Response flags",
+					"Flags": {
+						"_xEditElementName": "Flags",
+						"_xEditElementType": "etValue",
+						"_xEditElementPath": "INFO \\ ENAM - Response flags \\ Flags",
+						"Random": "1",
+						"Random End": "1"
+					},
+					"Reset Hours": "0.000000"
+				},
+				"Responses": {
+					"_xEditElementName": "Responses",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "INFO \\ Responses",
+					"items": [
+						{
+							"Response": {
+								"_xEditElementName": "Response",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "INFO \\ Responses \\ Response",
+								"TRDA - Response Data": {
+									"_xEditElementName": "TRDA - Response Data",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "INFO \\ Responses \\ Response \\ TRDA - Response Data",
+									"Emotion": "FFFF - None Reference [FFFFFFFF]",
+									"Response number": "1",
+									"Sound File": "NULL - Null Reference [00000000]",
+									"Unknown": "00",
+									"Interrupt Percentage": "0",
+									"Camera Target Alias": "-1",
+									"Camera Location Alias": "-1"
+								},
+								"NAM1 - Response Text": "You find a Courser, don't underestimate it. The chip's no good if you're dead.",
+								"NAM2 - Script Notes": "tone of \"it's hopeless... you're dead meat\"",
+								"NAM3 - Edits": "",
+								"NAM4 - Alternate LIP Text": "",
+								"NAM9 - Text Hash": "10 98 BA BE C5 8C D0 01"
+							}
+						}
+					]
+				},
+				"Conditions": {
+					"_xEditElementName": "Conditions",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "INFO \\ Conditions",
+					"items": [
+						{
+							"Condition": {
+								"_xEditElementName": "Condition",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "INFO \\ Conditions \\ Condition",
+								"CTDA - CTDA": {
+									"_xEditElementName": "CTDA - CTDA",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "INFO \\ Conditions \\ Condition \\ CTDA - CTDA",
+									"Type": "10000000",
+									"Unused": [
+										{
+											"Unused": "B9 B3 06"
+										},
+										{
+											"Unused": "B9 26"
+										}
+									],
+									"Comparison Value": "1.000000",
+									"Function": "GetIsAliasRef",
+									"Parameter #1": "015 Virgil",
+									"Parameter #2": {
+										"_xEditElementName": "Parameter #2",
+										"_xEditElementType": "etUnion",
+										"_xEditElementPath": "INFO \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+									},
+									"Run On": "Subject",
+									"Reference": "0",
+									"Parameter #3": "-1"
+								}
+							}
+						}
+					]
+				},
+				"NAM0 - Start Scene Phase": "",
+				"INAM - Subtitle Priority": "Normal"
+			},
+			"INFO_0020C5CB": {
+				"_recordSignature": "INFO",
+				"_formIdLoadOrder": "0020C5CB",
+				"_formIdFixed": "0020C5CB",
+				"_editorId": "",
+				"_fullName": "",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "[INFO:0020C5CB] ('Good luck finding a Courser chip. You're gonna need it...' in GRUP Topic Children of [DIAL:0020C5CA])",
+				"_xEditPath": "INFO",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [79] GRUP Quest Children of MQ205 \"Hunter/Hunted\" [QUST:000229EB] \\ [1] GRUP Topic Children of [DIAL:0020C5CA] \\ [0] [INFO:0020C5CB] ('Good luck finding a Courser chip. You're gonna need it...' in GRUP Topic Children of [DIAL:0020C5CA])",
+				"Topic": "[DIAL:0020C5CA]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "INFO \\ Record Header",
+					"Signature": "INFO",
+					"Data Size": "179",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "[INFO:0020C5CB] ('Good luck finding a Courser chip. You're gonna need it...' in GRUP Topic Children of [DIAL:0020C5CA])",
+					"Version Control Info 1": "04 35 01 00",
+					"Form Version": "131",
+					"Version Control Info 2": "02 00"
+				},
+				"ENAM - Response flags": {
+					"_xEditElementName": "ENAM - Response flags",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "INFO \\ ENAM - Response flags",
+					"Flags": {
+						"_xEditElementName": "Flags",
+						"_xEditElementType": "etValue",
+						"_xEditElementPath": "INFO \\ ENAM - Response flags \\ Flags",
+						"Random": "1"
+					},
+					"Reset Hours": "0.000000"
+				},
+				"Responses": {
+					"_xEditElementName": "Responses",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "INFO \\ Responses",
+					"items": [
+						{
+							"Response": {
+								"_xEditElementName": "Response",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "INFO \\ Responses \\ Response",
+								"TRDA - Response Data": {
+									"_xEditElementName": "TRDA - Response Data",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "INFO \\ Responses \\ Response \\ TRDA - Response Data",
+									"Emotion": "FFFF - None Reference [FFFFFFFF]",
+									"Response number": "1",
+									"Sound File": "NULL - Null Reference [00000000]",
+									"Unknown": "00",
+									"Interrupt Percentage": "0",
+									"Camera Target Alias": "-1",
+									"Camera Location Alias": "-1"
+								},
+								"NAM1 - Response Text": "Good luck finding a Courser chip. You're gonna need it...",
+								"NAM2 - Script Notes": "tone of \"it's hopeless... you're dead meat\"",
+								"NAM3 - Edits": "",
+								"NAM4 - Alternate LIP Text": "",
+								"NAM9 - Text Hash": "D0 B0 01 04 C5 8C D0 01"
+							}
+						}
+					]
+				},
+				"Conditions": {
+					"_xEditElementName": "Conditions",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "INFO \\ Conditions",
+					"items": [
+						{
+							"Condition": {
+								"_xEditElementName": "Condition",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "INFO \\ Conditions \\ Condition",
+								"CTDA - CTDA": {
+									"_xEditElementName": "CTDA - CTDA",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "INFO \\ Conditions \\ Condition \\ CTDA - CTDA",
+									"Type": "10000000",
+									"Unused": [
+										{
+											"Unused": "B5 B3 06"
+										},
+										{
+											"Unused": "B9 26"
+										}
+									],
+									"Comparison Value": "1.000000",
+									"Function": "GetIsAliasRef",
+									"Parameter #1": "015 Virgil",
+									"Parameter #2": {
+										"_xEditElementName": "Parameter #2",
+										"_xEditElementType": "etUnion",
+										"_xEditElementPath": "INFO \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+									},
+									"Run On": "Subject",
+									"Reference": "0",
+									"Parameter #3": "-1"
+								}
+							}
+						}
+					]
+				},
+				"NAM0 - Start Scene Phase": "",
+				"INAM - Subtitle Priority": "Normal"
+			},
+			"DIAL_0020C5CA": {
+				"_recordSignature": "DIAL",
+				"_formIdLoadOrder": "0020C5CA",
+				"_formIdFixed": "0020C5CA",
+				"_editorId": "",
+				"_fullName": "",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "[DIAL:0020C5CA]",
+				"_xEditPath": "DIAL",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [79] GRUP Quest Children of MQ205 \"Hunter/Hunted\" [QUST:000229EB] \\ [0] [DIAL:0020C5CA]",
+				"Quest": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "DIAL \\ Record Header",
+					"Signature": "DIAL",
+					"Data Size": "50",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "[DIAL:0020C5CA]",
+					"Version Control Info 1": "AC 1E 3A 00",
+					"Form Version": "127",
+					"Version Control Info 2": "00 00"
+				},
+				"PNAM - Priority": "50.000000",
+				"QNAM - Quest": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+				"DATA - Data": {
+					"_xEditElementName": "DATA - Data",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "DIAL \\ DATA - Data",
+					"Topic Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"Category": "Miscellaneous",
+					"Subtype": "Greeting"
+				},
+				"SNAM - Subtype Name": "GREE",
+				"TIFC - Info Count": "2"
+			},
+			"QUST_000229EB_MQ205": {
+				"_recordSignature": "QUST",
+				"_formIdLoadOrder": "000229EB",
+				"_formIdFixed": "000229EB",
+				"_editorId": "MQ205",
+				"_fullName": "Hunter/Hunted",
+				"_sourceFile": "Fallout4.esm",
+				"_xEditName": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+				"_xEditPath": "QUST",
+				"_xEditFullPath": " \\ [00] Fallout4.esm \\ [57] GRUP Top \"QUST\" \\ [78] MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+				"Record Header": {
+					"_xEditElementName": "Record Header",
+					"_xEditElementType": "etStruct",
+					"_xEditElementPath": "QUST \\ Record Header",
+					"Signature": "QUST",
+					"Data Size": "2763",
+					"Record Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+					"FormID": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+					"Version Control Info 1": "04 35 01 00",
+					"Form Version": "131",
+					"Version Control Info 2": "09 00"
+				},
+				"EDID - Editor ID": "MQ205",
+				"VMAD - Virtual Machine Adapter": {
+					"_xEditElementName": "VMAD - Virtual Machine Adapter",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter",
+					"Version": "6",
+					"Object Format": "2",
+					"Scripts": {
+						"_xEditElementName": "Scripts",
+						"_xEditElementType": "etArray",
+						"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts",
+						"items": [
+							{
+								"Script": {
+									"_xEditElementName": "Script",
+									"_xEditElementType": "etStruct",
+									"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script",
+									"ScriptName": "MQ205SignalStrengthScript",
+									"Flags": "Local",
+									"Properties": {
+										"_xEditElementName": "Properties",
+										"_xEditElementType": "etArray",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties",
+										"items": [
+											{
+												"Property": {
+													"_xEditElementName": "Property",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property",
+													"propertyName": "Commonwealth",
+													"Type": "Object",
+													"Flags": "Edited",
+													"Value": {
+														"_xEditElementName": "Value",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value",
+														"Object Union": {
+															"_xEditElementName": "Object Union",
+															"_xEditElementType": "etUnion",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union",
+															"Object v2": {
+																"_xEditElementName": "Object v2",
+																"_xEditElementType": "etStruct",
+																"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+																"FormID": "Commonwealth \"Commonwealth\" [WRLD:0000003C]",
+																"Alias": "None",
+																"Unused": "0"
+															}
+														}
+													}
+												}
+											},
+											{
+												"Property": {
+													"_xEditElementName": "Property",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property",
+													"propertyName": "MQ205",
+													"Type": "Object",
+													"Flags": "Edited",
+													"Value": {
+														"_xEditElementName": "Value",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value",
+														"Object Union": {
+															"_xEditElementName": "Object Union",
+															"_xEditElementType": "etUnion",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union",
+															"Object v2": {
+																"_xEditElementName": "Object v2",
+																"_xEditElementType": "etStruct",
+																"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+																"FormID": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+																"Alias": "None",
+																"Unused": "0"
+															}
+														}
+													}
+												}
+											},
+											{
+												"Property": {
+													"_xEditElementName": "Property",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property",
+													"propertyName": "SignalStrengthMessage",
+													"Type": "Object",
+													"Flags": "Edited",
+													"Value": {
+														"_xEditElementName": "Value",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value",
+														"Object Union": {
+															"_xEditElementName": "Object Union",
+															"_xEditElementType": "etUnion",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union",
+															"Object v2": {
+																"_xEditElementName": "Object v2",
+																"_xEditElementType": "etStruct",
+																"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+																"FormID": "SignalStrengthMessage \"Courser Signal Strength - %f%%\" [MESG:0023D7CF]",
+																"Alias": "None",
+																"Unused": "0"
+															}
+														}
+													}
+												}
+											},
+											{
+												"Property": {
+													"_xEditElementName": "Property",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property",
+													"propertyName": "Transmitter",
+													"Type": "Object",
+													"Flags": "Edited",
+													"Value": {
+														"_xEditElementName": "Value",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value",
+														"Object Union": {
+															"_xEditElementName": "Object Union",
+															"_xEditElementType": "etUnion",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union",
+															"Object v2": {
+																"_xEditElementName": "Object v2",
+																"_xEditElementType": "etStruct",
+																"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Scripts \\ Script \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+																"FormID": "MQ205_RadioTransmitterNewREF [REFR:00176516] (places RadioTransmitMarker [ACTI:0003C62C] in GRUP Cell Persistent Children of [CELL:00018AA2] (in Commonwealth \"Commonwealth\" [WRLD:0000003C]) at -1,0)",
+																"Alias": "None",
+																"Unused": "0"
+															}
+														}
+													}
+												}
+											}
+										]
+									}
+								}
+							}
+						]
+					},
+					"Script Fragments": {
+						"_xEditElementName": "Script Fragments",
+						"_xEditElementType": "etStruct",
+						"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments",
+						"Extra bind data version": "3",
+						"FragmentCount": "6",
+						"ScriptName": "Fragments:Quests:QF_MQ205_000229EB",
+						"Script": {
+							"_xEditElementName": "Script",
+							"_xEditElementType": "etUnion",
+							"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script",
+							"Script Data": {
+								"_xEditElementName": "Script Data",
+								"_xEditElementType": "etStruct",
+								"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data",
+								"Flags": "Local",
+								"Properties": {
+									"_xEditElementName": "Properties",
+									"_xEditElementType": "etArray",
+									"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties",
+									"items": [
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "Alias_CITTrigger01",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+															"Alias": "009 CITTrigger01",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "Alias_GreenetechTrigger01",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+															"Alias": "010 GreenetechTrigger01",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "DN009_MQ205",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "DN009_MQ205 [QUST:00064C66]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "GameDaysPassed",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "GameDaysPassed [GLOB:00000039]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "MQ205_GreenetechExtDoor",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ205_DoorEnableMarker [REFR:000BF417] (places EnableMarker [STAT:000E4610] in GRUP Cell Persistent Children of [CELL:00018AA2] (in Commonwealth \"Commonwealth\" [WRLD:0000003C]) at -1,0)",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "MQ205_InstituteRadio",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ205_InstituteRadio \"Institute Radio\" [QUST:000980FD]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "pDialogueRailroad",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "DialogueRailroad \"Railroad HQ - Core NPCs Generic\" [QUST:0005BC93]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "pMQ206",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "MQ206 \"The Molecular Level\" [QUST:000B1752]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										},
+										{
+											"Property": {
+												"_xEditElementName": "Property",
+												"_xEditElementType": "etStruct",
+												"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property",
+												"propertyName": "RadioDCMQ205Ready",
+												"Type": "Object",
+												"Flags": "Edited",
+												"Value": {
+													"_xEditElementName": "Value",
+													"_xEditElementType": "etUnion",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value",
+													"Object Union": {
+														"_xEditElementName": "Object Union",
+														"_xEditElementType": "etUnion",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union",
+														"Object v2": {
+															"_xEditElementName": "Object v2",
+															"_xEditElementType": "etStruct",
+															"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Script \\ Script Data \\ Properties \\ Property \\ Value \\ Object Union \\ Object v2",
+															"FormID": "RadioDCMQ205Ready [GLOB:00176DD0]",
+															"Alias": "None",
+															"Unused": "0"
+														}
+													}
+												}
+											}
+										}
+									]
+								}
+							}
+						},
+						"Fragments": {
+							"_xEditElementName": "Fragments",
+							"_xEditElementType": "etArray",
+							"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments",
+							"items": [
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "10",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ205_000229EB",
+										"FragmentName": "Fragment_Stage_0010_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "15",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ205_000229EB",
+										"FragmentName": "Fragment_Stage_0015_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "20",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ205_000229EB",
+										"FragmentName": "Fragment_Stage_0020_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "30",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ205_000229EB",
+										"FragmentName": "Fragment_Stage_0030_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "40",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ205_000229EB",
+										"FragmentName": "Fragment_Stage_0040_Item_00"
+									}
+								},
+								{
+									"Fragment": {
+										"_xEditElementName": "Fragment",
+										"_xEditElementType": "etStruct",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Script Fragments \\ Fragments \\ Fragment",
+										"Quest Stage": "100",
+										"Unknown": [
+											{
+												"Unknown": "0"
+											},
+											{
+												"Unknown": "1"
+											}
+										],
+										"Quest Stage Index": "0",
+										"ScriptName": "Fragments:Quests:QF_MQ205_000229EB",
+										"FragmentName": "Fragment_Stage_0100_Item_00"
+									}
+								}
+							]
+						}
+					},
+					"Aliases": {
+						"_xEditElementName": "Aliases",
+						"_xEditElementType": "etArray",
+						"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases",
+						"items": [
+							{
+								"Alias": {
+									"_xEditElementName": "Alias",
+									"_xEditElementType": "etStruct",
+									"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias",
+									"Object Union": {
+										"_xEditElementName": "Object Union",
+										"_xEditElementType": "etUnion",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union",
+										"Object v2": {
+											"_xEditElementName": "Object v2",
+											"_xEditElementType": "etStruct",
+											"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union \\ Object v2",
+											"FormID": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+											"Alias": "000 Z2-47",
+											"Unused": "0"
+										}
+									},
+									"Version": "6",
+									"Object Format": "2",
+									"Alias Scripts": {
+										"_xEditElementName": "Alias Scripts",
+										"_xEditElementType": "etArray",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts",
+										"items": [
+											{
+												"Script": {
+													"_xEditElementName": "Script",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script",
+													"ScriptName": "DefaultAliasOnDeath",
+													"Flags": "Local",
+													"Properties": {
+														"_xEditElementName": "Properties",
+														"_xEditElementType": "etArray",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties"
+													}
+												}
+											}
+										]
+									}
+								}
+							},
+							{
+								"Alias": {
+									"_xEditElementName": "Alias",
+									"_xEditElementType": "etStruct",
+									"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias",
+									"Object Union": {
+										"_xEditElementName": "Object Union",
+										"_xEditElementType": "etUnion",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union",
+										"Object v2": {
+											"_xEditElementName": "Object v2",
+											"_xEditElementType": "etStruct",
+											"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Object Union \\ Object v2",
+											"FormID": "MQ205 \"Hunter/Hunted\" [QUST:000229EB]",
+											"Alias": "005 Courser Chip",
+											"Unused": "0"
+										}
+									},
+									"Version": "6",
+									"Object Format": "2",
+									"Alias Scripts": {
+										"_xEditElementName": "Alias Scripts",
+										"_xEditElementType": "etArray",
+										"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts",
+										"items": [
+											{
+												"Script": {
+													"_xEditElementName": "Script",
+													"_xEditElementType": "etStruct",
+													"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script",
+													"ScriptName": "defaultaliasoncontainerchangedto",
+													"Flags": "Local",
+													"Properties": {
+														"_xEditElementName": "Properties",
+														"_xEditElementType": "etArray",
+														"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties",
+														"items": [
+															{
+																"Property": {
+																	"_xEditElementName": "Property",
+																	"_xEditElementType": "etStruct",
+																	"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property",
+																	"propertyName": "StageToSet",
+																	"Type": "Int32",
+																	"Flags": "Edited",
+																	"Value": {
+																		"_xEditElementName": "Value",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ VMAD - Virtual Machine Adapter \\ Aliases \\ Alias \\ Alias Scripts \\ Script \\ Properties \\ Property \\ Value"
+																	}
+																}
+															}
+														]
+													}
+												}
+											}
+										]
+									}
+								}
+							}
+						]
+					}
+				},
+				"FULL - Name": "Hunter/Hunted",
+				"DNAM - General": {
+					"_xEditElementName": "DNAM - General",
+					"_xEditElementType": "etSubRecord",
+					"_xEditElementPath": "QUST \\ DNAM - General",
+					"Flags": {
+						"_xEditElementName": "Flags",
+						"_xEditElementType": "etValue",
+						"_xEditElementPath": "QUST \\ DNAM - General \\ Flags",
+						"Run Once": "1"
+					},
+					"Priority": "70",
+					"Unused": [
+						{
+							"Unused": "00"
+						},
+						{
+							"Unused": "00 00 00"
+						}
+					],
+					"Delay Time": "0.000000",
+					"Type": "Main Quest"
+				},
+				"XNAM - Quest Completion XP": "XPActTwo [GLOB:000AEF8F]",
+				"FLTR - Filter": "Main Quest\\",
+				"NEXT - Marker": "",
+				"Stages": {
+					"_xEditElementName": "Stages",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "QUST \\ Stages",
+					"items": [
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "10",
+									"Flags": {
+										"_xEditElementName": "Flags",
+										"_xEditElementType": "etValue",
+										"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index \\ Flags",
+										"Run On Start": "1"
+									},
+									"Unknown": "0"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "[LOG] [ObjD] Travel to C.I.T.",
+												"CNAM - Log Entry": "Virgil has instructed me to travel to the old C.I.T. ruins and see if I can pick up a signal from a Courser using my Pip-Boy."
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "15",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "27"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "[LOG] [ObjCD] Tune to Courser's Radio Frequency",
+												"CNAM - Log Entry": "I need to tune to the Courser's Radio Frequency I picked up near the old C.I.T. ruins. With some luck the signal should lead me to a Courser."
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "20",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "25"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "[LOG] [ObjCD] Use the Courser's Radio Frequency to Track Courser ",
+												"CNAM - Log Entry": "I have locked on to the Courser's Radio Frequency using my Pip-Boy. Now I need to follow the signal and find the Courser."
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "30",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "25"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "[LOG] [ObjCD] Kill the Courser",
+												"CNAM - Log Entry": "The signal led me to Greenetech Genetics in Cambridge. I now need to find the Courser, kill him, and recover the chip... no trivial matter according to Virgil. I should proceed with caution. "
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "40",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "25"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+												"NAM2 - Note": "[LOG] [ObjCD] Recover Chip",
+												"CNAM - Log Entry": "I managed to kill the Courser in Greenetech Genetics. Now I need to recover the chip."
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Stage": {
+								"_xEditElementName": "Stage",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Stages \\ Stage",
+								"INDX - Stage Index": {
+									"_xEditElementName": "INDX - Stage Index",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ INDX - Stage Index",
+									"Stage Index": "100",
+									"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+									"Unknown": "25"
+								},
+								"Log Entries": {
+									"_xEditElementName": "Log Entries",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries",
+									"items": [
+										{
+											"Log Entry": {
+												"_xEditElementName": "Log Entry",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry",
+												"QSDT - Stage Flags": {
+													"_xEditElementName": "QSDT - Stage Flags",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Stages \\ Stage \\ Log Entries \\ Log Entry \\ QSDT - Stage Flags",
+													"Complete Quest": "1"
+												},
+												"NAM2 - Note": "[LOG] [ObjC] [Achievement] Recover Chip",
+												"CNAM - Log Entry": "I have killed the Courser in Greenetech Genetics and recovered the chip. "
+											}
+										}
+									]
+								}
+							}
+						}
+					]
+				},
+				"Objectives": {
+					"_xEditElementName": "Objectives",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "QUST \\ Objectives",
+					"items": [
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "10",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Travel to C.I.T.",
+								"Targets": {
+									"_xEditElementName": "Targets",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets",
+									"items": [
+										{
+											"Target": {
+												"_xEditElementName": "Target",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target",
+												"QSTA - Target": {
+													"_xEditElementName": "QSTA - Target",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ QSTA - Target",
+													"Alias": "007 CIT Map Marker",
+													"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+													"Keyword": "NULL - Null Reference [00000000]"
+												}
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "15",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Tune to Courser's Radio Frequency"
+							}
+						},
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "20",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Use the Courser's Radio Frequency to Track Courser"
+							}
+						},
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "30",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Kill the Courser",
+								"Targets": {
+									"_xEditElementName": "Targets",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets",
+									"items": [
+										{
+											"Target": {
+												"_xEditElementName": "Target",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target",
+												"QSTA - Target": {
+													"_xEditElementName": "QSTA - Target",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ QSTA - Target",
+													"Alias": "000 Z2-47",
+													"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+													"Keyword": "NULL - Null Reference [00000000]"
+												},
+												"Conditions": {
+													"_xEditElementName": "Conditions",
+													"_xEditElementType": "etSubRecordArray",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions",
+													"items": [
+														{
+															"Condition": {
+																"_xEditElementName": "Condition",
+																"_xEditElementType": "etSubRecordStruct",
+																"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition",
+																"CTDA - CTDA": {
+																	"_xEditElementName": "CTDA - CTDA",
+																	"_xEditElementType": "etSubRecord",
+																	"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA",
+																	"Type": "10000000",
+																	"Unused": [
+																		{
+																			"Unused": "00 00 00"
+																		},
+																		{
+																			"Unused": "B9 26"
+																		}
+																	],
+																	"Comparison Value": "0.000000",
+																	"Function": "HasMagicEffect",
+																	"Parameter #1": "ChameleonEffectStealthBoy \"Stealth Field\" [MGEF:00102B70]",
+																	"Parameter #2": {
+																		"_xEditElementName": "Parameter #2",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+																	},
+																	"Run On": "Subject",
+																	"Reference": "0",
+																	"Parameter #3": "-1"
+																}
+															}
+														},
+														{
+															"Condition": {
+																"_xEditElementName": "Condition",
+																"_xEditElementType": "etSubRecordStruct",
+																"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition",
+																"CTDA - CTDA": {
+																	"_xEditElementName": "CTDA - CTDA",
+																	"_xEditElementType": "etSubRecord",
+																	"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA",
+																	"Type": "10010000",
+																	"Unused": [
+																		{
+																			"Unused": "00 00 00"
+																		},
+																		{
+																			"Unused": "B9 26"
+																		}
+																	],
+																	"Comparison Value": "1.000000",
+																	"Function": "GetInCell",
+																	"Parameter #1": "GreenetechGenetics02 \"Greenetech Genetics\" [CELL:00164A88]",
+																	"Parameter #2": {
+																		"_xEditElementName": "Parameter #2",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+																	},
+																	"Run On": "Reference",
+																	"Reference": "PlayerRef [PLYR:00000014]",
+																	"Parameter #3": "-1"
+																}
+															}
+														},
+														{
+															"Condition": {
+																"_xEditElementName": "Condition",
+																"_xEditElementType": "etSubRecordStruct",
+																"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition",
+																"CTDA - CTDA": {
+																	"_xEditElementName": "CTDA - CTDA",
+																	"_xEditElementType": "etSubRecord",
+																	"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA",
+																	"Type": "10000000",
+																	"Unused": [
+																		{
+																			"Unused": "00 00 00"
+																		},
+																		{
+																			"Unused": "B9 26"
+																		}
+																	],
+																	"Comparison Value": "1.000000",
+																	"Function": "GetInCell",
+																	"Parameter #1": "GreenetechGenetics01 \"Greenetech Genetics\" [CELL:0009656C]",
+																	"Parameter #2": {
+																		"_xEditElementName": "Parameter #2",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+																	},
+																	"Run On": "Reference",
+																	"Reference": "PlayerRef [PLYR:00000014]",
+																	"Parameter #3": "-1"
+																}
+															}
+														}
+													]
+												}
+											}
+										},
+										{
+											"Target": {
+												"_xEditElementName": "Target",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target",
+												"QSTA - Target": {
+													"_xEditElementName": "QSTA - Target",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ QSTA - Target",
+													"Alias": "013 GreenetechDoor",
+													"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+													"Keyword": "NULL - Null Reference [00000000]"
+												},
+												"Conditions": {
+													"_xEditElementName": "Conditions",
+													"_xEditElementType": "etSubRecordArray",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions",
+													"items": [
+														{
+															"Condition": {
+																"_xEditElementName": "Condition",
+																"_xEditElementType": "etSubRecordStruct",
+																"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition",
+																"CTDA - CTDA": {
+																	"_xEditElementName": "CTDA - CTDA",
+																	"_xEditElementType": "etSubRecord",
+																	"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA",
+																	"Type": "10000000",
+																	"Unused": [
+																		{
+																			"Unused": "00 00 00"
+																		},
+																		{
+																			"Unused": "B9 26"
+																		}
+																	],
+																	"Comparison Value": "0.000000",
+																	"Function": "GetInCell",
+																	"Parameter #1": "GreenetechGenetics02 \"Greenetech Genetics\" [CELL:00164A88]",
+																	"Parameter #2": {
+																		"_xEditElementName": "Parameter #2",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+																	},
+																	"Run On": "Reference",
+																	"Reference": "PlayerRef [PLYR:00000014]",
+																	"Parameter #3": "-1"
+																}
+															}
+														},
+														{
+															"Condition": {
+																"_xEditElementName": "Condition",
+																"_xEditElementType": "etSubRecordStruct",
+																"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition",
+																"CTDA - CTDA": {
+																	"_xEditElementName": "CTDA - CTDA",
+																	"_xEditElementType": "etSubRecord",
+																	"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA",
+																	"Type": "10000000",
+																	"Unused": [
+																		{
+																			"Unused": "00 00 00"
+																		},
+																		{
+																			"Unused": "B9 26"
+																		}
+																	],
+																	"Comparison Value": "0.000000",
+																	"Function": "GetInCell",
+																	"Parameter #1": "GreenetechGenetics01 \"Greenetech Genetics\" [CELL:0009656C]",
+																	"Parameter #2": {
+																		"_xEditElementName": "Parameter #2",
+																		"_xEditElementType": "etUnion",
+																		"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ Conditions \\ Condition \\ CTDA - CTDA \\ Parameter #2"
+																	},
+																	"Run On": "Reference",
+																	"Reference": "PlayerRef [PLYR:00000014]",
+																	"Parameter #3": "-1"
+																}
+															}
+														}
+													]
+												}
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Objective": {
+								"_xEditElementName": "Objective",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Objectives \\ Objective",
+								"QOBJ - Objective Index": "40",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"NNAM - Display Text": "Recover Courser Chip",
+								"Targets": {
+									"_xEditElementName": "Targets",
+									"_xEditElementType": "etSubRecordArray",
+									"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets",
+									"items": [
+										{
+											"Target": {
+												"_xEditElementName": "Target",
+												"_xEditElementType": "etSubRecordStruct",
+												"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target",
+												"QSTA - Target": {
+													"_xEditElementName": "QSTA - Target",
+													"_xEditElementType": "etSubRecord",
+													"_xEditElementPath": "QUST \\ Objectives \\ Objective \\ Targets \\ Target \\ QSTA - Target",
+													"Alias": "000 Z2-47",
+													"Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+													"Keyword": "NULL - Null Reference [00000000]"
+												}
+											}
+										}
+									]
+								}
+							}
+						}
+					]
+				},
+				"ANAM - Next Alias ID": "16",
+				"Aliases": {
+					"_xEditElementName": "Aliases",
+					"_xEditElementType": "etSubRecordArray",
+					"_xEditElementPath": "QUST \\ Aliases",
+					"items": [
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALLS - Location Alias ID": "8",
+								"ALID - Alias Name": "InstituteLocation",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Allow Reserved": "1"
+								},
+								"ALFL - Specific Location": "InstituteExteriorLocation \"The Institute\" [LCTN:001F1DFA]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALLS - Location Alias ID": "4",
+								"ALID - Alias Name": "GreenetechGeneticsLocation",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Allow Reserved": "1"
+								},
+								"ALFL - Specific Location": "GreenetechGeneticsLocation \"Greenetech Genetics\" [LCTN:0007D6B8]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "0",
+								"ALID - Alias Name": "Z2-47",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Allow Disabled": "1"
+								},
+								"ALUA - Unique Actor": "Z2-47 \"Z2-47\" [NPC_:0004EFEC]",
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "1",
+								"ALID - Alias Name": "K1-98",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Allow Disabled": "1"
+								},
+								"ALUA - Unique Actor": "K1-98 \"K1-98\" [NPC_:0004EFE2]",
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "2",
+								"ALID - Alias Name": "Greenetech Map Marker",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"Location Alias Reference": {
+									"_xEditElementName": "Location Alias Reference",
+									"_xEditElementType": "etSubRecordStruct",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ Location Alias Reference",
+									"ALFA - Alias": "004 GreenetechGeneticsLocation",
+									"ALRT - Ref Type": "MapMarkerRefType [LCRT:0002271F]"
+								},
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "5",
+								"ALID - Alias Name": "Courser Chip",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Quest Object": "1",
+									"Create Ref - Temp": "1",
+									"No Pickpocket": "1"
+								},
+								"Create Reference to Object": {
+									"_xEditElementName": "Create Reference to Object",
+									"_xEditElementType": "etSubRecordStruct",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ Create Reference to Object",
+									"ALCO - Object": "MQ205_CourserChip \"Courser Chip\" [MISC:0006D0E8]",
+									"ALCA - Alias": {
+										"_xEditElementName": "ALCA - Alias",
+										"_xEditElementType": "etSubRecord",
+										"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ Create Reference to Object \\ ALCA - Alias",
+										"Alias": "000 Z2-47",
+										"Create": "In"
+									},
+									"ALCL - Level": "Easy"
+								},
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "7",
+								"ALID - Alias Name": "CIT Map Marker",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"Location Alias Reference": {
+									"_xEditElementName": "Location Alias Reference",
+									"_xEditElementType": "etSubRecordStruct",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ Location Alias Reference",
+									"ALFA - Alias": "008 InstituteLocation",
+									"ALRT - Ref Type": "MapMarkerRefType [LCRT:0002271F]"
+								},
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "9",
+								"ALID - Alias Name": "CITTrigger01",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Allow Disabled": "1"
+								},
+								"Location Alias Reference": {
+									"_xEditElementName": "Location Alias Reference",
+									"_xEditElementType": "etSubRecordStruct",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ Location Alias Reference",
+									"ALFA - Alias": "008 InstituteLocation",
+									"ALRT - Ref Type": "AutofillGeneric03 [LCRT:0007828D]"
+								},
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "10",
+								"ALID - Alias Name": "GreenetechTrigger01",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Allow Disabled": "1"
+								},
+								"ALFR - Forced Reference": "MQ205_SetStage30REF [REFR:0006D0E7] (places DefaultSetStageTriggerPlayerOnly [ACTI:0003251F] in GRUP Cell Persistent Children of [CELL:00018AA2] (in Commonwealth \"Commonwealth\" [WRLD:0000003C]) at -1,0)",
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "13",
+								"ALID - Alias Name": "GreenetechDoor",
+								"FNAM - Flags": "0000000000000000000000000000000000000000000000000000000000000000",
+								"ALFR - Forced Reference": "[REFR:00021EDD] (places HitDoorLg01Load \"Door\" [DOOR:000E1C41] in GRUP Cell Persistent Children of [CELL:00018AA2] (in Commonwealth \"Commonwealth\" [WRLD:0000003C]) at -1,0)",
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						},
+						{
+							"Alias": {
+								"_xEditElementName": "Alias",
+								"_xEditElementType": "etSubRecordStruct",
+								"_xEditElementPath": "QUST \\ Aliases \\ Alias",
+								"ALST - Reference Alias ID": "15",
+								"ALID - Alias Name": "Virgil",
+								"FNAM - Flags": {
+									"_xEditElementName": "FNAM - Flags",
+									"_xEditElementType": "etSubRecord",
+									"_xEditElementPath": "QUST \\ Aliases \\ Alias \\ FNAM - Flags",
+									"Optional": "1",
+									"Allow Dead": "1",
+									"Allow Disabled": "1",
+									"Allow Reserved": "1"
+								},
+								"ALUA - Unique Actor": "Virgil \"Virgil\" [NPC_:0006B503]",
+								"VTCK - Voice Types": "NULL - Null Reference [00000000]",
+								"ALED - Alias End": ""
+							}
+						}
+					]
+				},
+				"GNAM - Quest Group": "qgMQ205 [KYWD:000E6B28]",
+				"SNAM - SWF File": "Components\\Quest Vault Boys\\Act 2 Quest\\MQ205_Hunter-Hunted.swf"
+			}
+		},
+		"_rootType": "selectedRecords",
+		"selectedRecordCount": "4"
+	},
+	"schema": "K2040_xEdit_JSON_Exporter_v1_6",
+	"description": "Full raw xEdit tree export",
+	"exporter": "K2040_xEdit_JSON_Exporter_v1_6.pas",
+	"exportMode": "ALL",
+	"exportedRecordCount": "4",
+	"exportValidation": {
+		"schema": "K2040_xEdit_JSON_Exporter_validation_v1_6",
+		"status": "generated",
+		"note": "For Bethesda plugins, TES4 HEDR Number of Records commonly compares to non-TES4 main records plus GRUP containers.",
+		"formula": "calculatedHeaderComparableTotal = exportedMainRecords - exportedTES4Records + detectedGroupContainers",
+		"headerRecordCount": "",
+		"exportedMainRecords": "4",
+		"exportedTES4Records": "0",
+		"exportedNonTES4MainRecords": "4",
+		"detectedGroupContainers": "3",
+		"calculatedHeaderComparableTotal": "7",
+		"matchesHeader": "false",
+		"recordSignatures": {
+			"INFO": "2",
+			"DIAL": "1",
+			"QUST": "1"
+		},
+		"detectedGroupNames": [
+			{
+				"name": "GRUP Top \"QUST\""
+			},
+			{
+				"name": "GRUP Quest Children of MQ205 \"Hunter/Hunted\" [QUST:000229EB]"
+			},
+			{
+				"name": "GRUP Topic Children of [DIAL:0020C5CA]"
+			}
+		]
+	},
+	"outputFile": "E:\\Jeux\\FO4Edit 4.1.5f\\Edit Scripts\\K2040_xEdit_JSON_Exporter\\Exports\\mq205_quest.json",
+	"autoNamingPattern": "<PluginName>.json or <PluginName>_SIGNATURES.json for selected records"
+}
